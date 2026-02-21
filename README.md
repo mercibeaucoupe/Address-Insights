@@ -2,7 +2,7 @@
 
 A web application that provides walkability scores, driving scores, and urban index ratings for any US address. Built with Next.js, MUI, and Mapbox.
 
-**Live Demo:** [Your Vercel URL here]
+**Live Demo:** https://address-insights-teal.vercel.app
 
 ## Features
 
